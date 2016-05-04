@@ -2,22 +2,23 @@
 
 ## Finalité
 
-Faciliter la vie des usagers et les agents de l'administration publique
+Etre produite et exploitée par une administration centrale ou territoriale.
+Présenter un intérêt pour des réutilisateurs publics ou privés.
 
 ## Exigences
 
-* avoir une description fonctionnelle claire et succincte de l'API à renseigner sur API.GOUV
-* avoir une documentation technique en ligne
-* avoir une documentation technique claire
-* un lien en ligne pour demande l'accès à l'API
+* avoir une description fonctionnelle claire et succincte de l'API à renseigner sur API.GOUV,
+* avoir une documentation technique en ligne et claire,
+* disposer d'une procédure en ligne pour demander l'accès à l'API si elle n'est pas totalement ouverte.
 
-Le critère d'acceptance est de pouvoir intégrer l'API en une semaine ou moins
+Le critère d'acceptation principal est de pouvoir tester l'API en moins d'une journée et de l'intégrer en moins d'une semaine.
 
-## Bonne pratique
+## Bonnes pratiques
 
- * fournir un documentation sous le format [OPEN API](https://openapis.org/)
- * fournir un pertinent démontrant l'utilisation de l'API
- * prévoir les modalités d'accès à l'API
+ * fournir une documentation sous le format [OPEN API](https://openapis.org/)
+ * fournir des exemples pertinents démontrant l'utilisation de l'API
+ * fournir une page de statistiques publique exhibant les volumétries pertinentes pour l'API concernée (nombre de hits, mais surtout mesures sectorielles comme nombre de courses de taxi (le.taxi), nombre de candidatures simplifiées aux marchés publics (MPS) ...
+ * décrire simplement les modalités d'accès à l'API (CGU, licence ..) et simplifier au maximum l'enrôlement
  * avoir un environnement Bac à sable pour tester facilement l'API
 
 ## [Ajouter dès maintenant votre API](https://github.com/sgmap/api.gouv.fr/blob/gh-pages/CONTRIBUTING.md)
