@@ -23,5 +23,5 @@ Le critère d'acceptation principal est de pouvoir tester l'API en moins d'une j
  * décrire simplement les modalités d'accès à l'API (CGU, licence ..) et simplifier au maximum l'enrôlement
  * avoir un environnement Bac à sable pour tester facilement l'API
 
-## [Ajouter dès maintenant votre API](https://github.com/sgmap/api.gouv.fr/blob/gh-pages/CONTRIBUTING.md)
+## [Ajouter dès maintenant votre API](https://github.com/sgmap/api.gouv.fr/blob/master/CONTRIBUTING.md)
 
