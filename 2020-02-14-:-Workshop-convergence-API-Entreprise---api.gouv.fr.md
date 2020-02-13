@@ -16,7 +16,7 @@ Tendance “politique” qui veut plutôt mettre en relation sur un guichet uniq
 
 Sur API GOUV : est-ce qu’on veut donner un traitement différent aux hub et mettre ainsi en avant le travail de vérification et simplification réalisé sur les hubs d’API ? est-ce qu’on veut transférer les utilisateurs le plus tôt ou le plus tard possible vers les sites propres des API quand ils existent ? quel niveau de détail récupérer d’api entreprise (liste des données notamment) et peut-on espérer avoir ce même niveau de détail en comparaison, auprès des autres fournisseurs d’API ?
 
-# Idéation
+## Idéation
 
 api gouv pourrait traiter la préférence données aux hub via des mises en avant dans le cadre de cas d’usage on pourrait s’acheminer vers un magasin à la carte des données, qui génererait autant de demande d’habilitation que nécessaire.
 
@@ -26,6 +26,22 @@ api gouv pourrait traiter la préférence données aux hub via des mises en avan
 - à quel moment les utilisateurs vont sur api gouv / api entreprises ?
 - hypothèse temporelle : l’inspiration, le storytelling, la veille, la compréhension du cadre juridique, les phases de construction d’un service numérique se passent sur api gouv. L’utilisation, l’implémentation technique, les détails de la configuration technique se passent sur api.entreprise.
 
-## Maquettage & propositions
+## Brainstorming connexes
+
+### Hub d'API versus API de FS
+
+Constat : la différence / l'apport des hubs n'est pas claire pour l'utilisateur
+
+Idées :
+- Différencier les Hub d'API par rapport aux API classiques et leur créer une page dédiée, qui explique ce qu'est un Hub. Ne plus les faire apparaitre dans le catalogue.
+- Garder les hubs dans le catalogue comme les autres API, mais différencier la page API des Hubs en insistant sur l'apport du hub par rapport aux APIs qu'il aggrège.
+
+### La recherche API-driven versus Data-driven
+Constat : La recherche est actuellement API driven. Les utilisateurs auraient besoin d'une recherche Data-driven (Quotient familial, Adresse...)
+
+Idées :
+- Rendre les données disponibles dans le search et dans les pages d'API.
+- Créer un parcours d'onboarding dans le site, dans lequel les FD pourraient faire leur marché et conclure par une liste d'API à contacter / recevoir une habilitation.
+
 
 
