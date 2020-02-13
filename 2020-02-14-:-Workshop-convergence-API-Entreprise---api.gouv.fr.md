@@ -16,17 +16,13 @@ Tendance “politique” qui veut plutôt mettre en relation sur un guichet uniq
 
 Sur API GOUV : est-ce qu’on veut donner un traitement différent aux hub et mettre ainsi en avant le travail de vérification et simplification réalisé sur les hubs d’API ? est-ce qu’on veut transférer les utilisateurs le plus tôt ou le plus tard possible vers les sites propres des API quand ils existent ? quel niveau de détail récupérer d’api entreprise (liste des données notamment) et peut-on espérer avoir ce même niveau de détail en comparaison, auprès des autres fournisseurs d’API ?
 
-## Idéation
-
-api gouv pourrait traiter la préférence données aux hub via des mises en avant dans le cadre de cas d’usage on pourrait s’acheminer vers un magasin à la carte des données, qui génererait autant de demande d’habilitation que nécessaire.
-
 ## Hypothèses et suite
 
 - Dorine essaie de creuser l’USP d’api entreprises par rapport aux API qu’elle regroupe : comment qualifier le hub ? quels critères peut-on mettre en avant et montrer à l’utilisateur, pour lui permettre de différencier le hub d’une autre solution moins qualitative ?
 - à quel moment les utilisateurs vont sur api gouv / api entreprises ?
 - hypothèse temporelle : l’inspiration, le storytelling, la veille, la compréhension du cadre juridique, les phases de construction d’un service numérique se passent sur api gouv. L’utilisation, l’implémentation technique, les détails de la configuration technique se passent sur api.entreprise.
 
-## Brainstorming connexes
+## Idéation
 
 ### Hub d'API versus API de FS
 
